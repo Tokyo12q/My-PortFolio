@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Yousef Saeed - Portfolio</title>
+    <!-- Import Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Import Google Font (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-slate-50 font-inter text-slate-800 antialiased">
+
+    <!-- Container -->
+    <div class="max-w-4xl mx-auto p-5 md:p-10">
+
+        <!-- Header & Navigation -->
+        <header>
+            <nav class="flex justify-between items-center py-6 mb-12">
+                <!-- Your Name/Logo -->
+                <h1 class="text-2xl font-bold text-indigo-600">
+                    Mohammed Yousef Saeed
+                </h1>
+                <!-- Navigation Links -->
+                <ul class="hidden md:flex space-x-6">
+                    <li><a href="#about" class="font-medium text-slate-600 hover:text-indigo-600 transition-colors">About</a></li>
+                    <li><a href="#skills" class="font-medium text-slate-600 hover:text-indigo-600 transition-colors">Skills</a></li>
+                    <li><a href="#project" class="font-medium text-slate-600 hover:text-indigo-600 transition-colors">Projects</a></li>
+                    <li><a href="#contact" class="font-medium text-slate-600 hover:text-indigo-600 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- Section 1: About Me (Hero Section) -->
+            <section id="about" class="text-center py-16">
+                <!-- Profile Image Placeholder -->
+                <img src="photo_2025-05-04_15-02-33.jpg" 
+                     alt="Profile picture for Mohammed Yousef Saeed"
+                     onerror="this.src='https://placehold.co/200x200?text=Profile+Image'"
+                     class="w-40 h-40 md:w-48 md:h-48 rounded-full mx-auto mb-6 shadow-xl border-4 border-white">
+                
+                <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+                    Hi, I'm Mohammed Yousef Saeed
+                </h2>
+                <p class="text-xl md:text-2xl text-indigo-600 mb-8">
+                    Computer Science Student at Sulaimani University
+                </p>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
+                    I am 21 years old, from Kurdistan, and live in Takya township, Chamchamal district, Sulaimani province. I am a passionate student learning and building my future in computer science.
+                </p>
+            </section>
+
+            <!-- Section 2: Skills -->
+            <section id="skills" class="py-16">
+                <h3 class="text-3xl font-bold text-center mb-12">
+                    My Skills
+                </h3>
+                <!-- Skills List (Styled as Pills) -->
+                <ul class="flex flex-wrap justify-center gap-3 md:gap-4 max-w-2xl mx-auto">
+                    <!-- I fixed the "PAYTHIN" typo to "PYTHON" -->
+                    <li class="bg-white text-slate-700 font-medium px-5 py-3 rounded-full shadow-md hover:bg-indigo-50 transition-transform hover:-translate-y-1 cursor-default">HTML</li>
+                    <li class="bg-white text-slate-700 font-medium px-5 py-3 rounded-full shadow-md hover:bg-indigo-50 transition-transform hover:-translate-y-1 cursor-default">CSS</li>
+                    <li class="bg-white text-slate-700 font-medium px-5 py-3 rounded-full shadow-md hover:bg-indigo-50 transition-transform hover:-translate-y-1 cursor-default">JavaScript (JS)</li>
+                    <li class="bg-white text-slate-700 font-medium px-5 py-3 rounded-full shadow-md hover:bg-indigo-50 transition-transform hover:-translate-y-1 cursor-default">Python</li>
+                    <li class="bg-white text-slate-700 font-medium px-5 py-3 rounded-full shadow-md hover:bg-indigo-50 transition-transform hover:-translate-y-1 cursor-default">Java</li>
+                    <li class="bg-white text-slate-700 font-medium px-5 py-3 rounded-full shadow-md hover:bg-indigo-50 transition-transform hover:-translate-y-1 cursor-default">Design</li>
+                </ul>
+            </section>
+
+            <!-- Section 3: Projects -->
+            <section id="project" class="py-16">
+                <h3 class="text-3xl font-bold text-center mb-12">
+                    Projects
+                </h3>
+                <!-- Project Cards Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Project Card 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                        <h4 class="text-xl font-semibold text-indigo-700 mb-2">Portfolio</h4>
+                        <p class="text-slate-600">A personal website to showcase my skills and projects (this very site!). Built with HTML and styled with Tailwind CSS.</p>
+                    </div>
+                    <!-- Project Card 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                        <h4 class="text-xl font-semibold text-indigo-700 mb-2">Online DataBase</h4>
+                        <p class="text-slate-600">A web-based application for managing and querying data online, likely using technologies like SQL or a cloud database.</p>
+                    </div>
+                    <!-- Project Card 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                        <h4 class="text-xl font-semibold text-indigo-700 mb-2">AI Game</h4>
+                        <p class="text-slate-600">A game (perhaps chess, checkers, or a new concept) where the opponent is controlled by an artificial intelligence algorithm.</p>
+                    </div>
+                    <!-- Project Card 4 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                        <h4 class="text-xl font-semibold text-indigo-700 mb-2">Airline Reservation System</h4>
+                        <p class="text-slate-600">A software system to manage flight bookings, passenger information, and flight schedules, likely built in Java or Python.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Contact -->
+            <section id="contact" class="py-16">
+                <h3 class="text-3xl font-bold text-center mb-12">
+                    Get In Touch
+                </h3>
+                <!-- Contact Form Card -->
+                <div class="bg-white p-8 md:p-10 rounded-xl shadow-lg max-w-lg mx-auto">
+                    <p class="text-center text-slate-600 mb-6">
+                        Have a question or want to work together? Fill out the form below.
+                    </p>
+                    <!-- 
+                        NOTE: A real form needs a backend to work. 
+                        This is just the front-end design.
+                        I also removed the "Password" field, as you should NEVER
+                        ask a user for their email password.
+                    -->
+                    <form action="#" method="POST">
+                        <!-- Name Input -->
+                        <div class="mb-5">
+                            <label for="name" class="block text-sm font-medium text-slate-700 mb-1">Your Name</label>
+                            <input type="text" id="name" name="name" required
+                                   class="w-full p-3 border border-slate-300 rounded-lg bg-slate-50 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        </div>
+                        <!-- Email Input -->
+                        <div class="mb-5">
+                            <label for="email" class="block text-sm font-medium text-slate-700 mb-1">Your Email</label>
+                            <input type="email" id="email" name="email" required
+                                   class="w-full p-3 border border-slate-300 rounded-lg bg-slate-50 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        </div>
+                        <!-- Message Input -->
+                        <div class="mb-5">
+                            <label for="message" class="block text-sm font-medium text-slate-700 mb-1">Message</label>
+                            <textarea id="message" name="message" rows="4" required
+                                      class="w-full p-3 border border-slate-300 rounded-lg bg-slate-50 focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+                        </div>
+                        <!-- Submit Button -->
+                        <div>
+                            <button type="submit"
+                                    class="w-full bg-indigo-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-indigo-700 transition-colors shadow-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Direct Contact Info -->
+                <div class="text-center mt-12">
+                    <h4 class="text-xl font-semibold mb-4 text-slate-800">Or Contact Me Directly</h4>
+                    <p class="text-lg text-slate-600 mb-2">
+                        <strong>Email:</strong> mohamadyosf09@gmail.com
+                    </p>
+                    <p class="text-lg text-slate-600">
+                        <strong>Number:</strong> 07713255405
+                    </p>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center py-10 mt-16 border-t border-slate-200">
+            <p class="text-slate-500">
+                &copy; 2025 Mohammed Yousef Saeed. All rights reserved.
+            </p>
+        </footer>
+
+    </div> <!-- End Container -->
+
+</body>
+
+</html>
